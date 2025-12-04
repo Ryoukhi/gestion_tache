@@ -1,5 +1,9 @@
 package com.xp.taches.models;
 
+import java.time.LocalDate;
+
+import com.xp.taches.utils.Statut;
+
 import jakarta.persistence.*;
 import lombok.*;
 
@@ -13,6 +17,8 @@ public class Task {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
     private String title;
-    private boolean completed;
+    private String description;
+    private LocalDate echeance;
+    private Statut statut;
 }
 
